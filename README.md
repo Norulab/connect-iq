@@ -1,5 +1,15 @@
 # connect-iq
 
+<a href="https://norulab.com/en/watch-faces/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="48" height="48" alt="Norulab"></a>
+
+This is Norulab’s fork of [Andrew Khassapov’s original tutorial](https://andrewkhassapov.github.io/connect-iq/).
+
+**Try the same watch face on two screens.** After building your first project, open [Phosphore’s Monkey C example](https://github.com/Norulab/phosphore-connect-iq#compare-two-displays). Compare the Venu 4 and Instinct 2S layouts. In the simulator, watch where the curve moves to leave room for the secondary display.
+
+[Install Phosphore for free](https://norulab.com/garmin-watch-faces/phosphore/) · [Find watch faces for your Garmin](https://norulab.com/en/watch-faces/garmin-collection/#finder) · [Request a custom design](https://norulab.com/en/watch-faces/#watch-face-licensing)
+
+---
+
 ## Creating a Garmin watch-face 101 [^1]
 
 You've got yourself a fancy new Garmin watch ⌚.
